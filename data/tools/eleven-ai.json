@@ -1,0 +1,26 @@
+{
+  "name": "Eleven AI",
+  "slug": "eleven-ai",
+  "url": "https://elevenai.app/",
+  "tagline": "Browser AI voice generator with multilingual TTS, authorized voice cloning, custom voice design and narration for videos, courses and podcasts",
+  "description": "Eleven AI is a browser-based AI voice generator and text-to-speech studio for lifelike multilingual narration, ads, courses, podcasts, and product videos. Paste a script, choose a public multilingual voice, and direct pauses, emphasis, and pace before generating speech. Create authorized private voice clones from a reference clip you control, or describe age, energy, accent, texture, and character in voice design. Keep generation history in one workspace and turn recorded audio into editable text with built-in speech-to-text. Built for creators, marketers, educators, podcasters, video teams, and localization teams. Freemium: a free tier lets you try text-to-speech in the browser; paid plans add generation volume and features. Use only authorized reference voices, review names, numbers and tone before publishing, and keep a human review step for important releases. https://elevenai.app/",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "text-to-speech",
+    "ai-voice",
+    "voice-cloning",
+    "multilingual",
+    "audio",
+    "narration"
+  ],
+  "alternatives_to": [
+    "PlayHT",
+    "Murf",
+    "Resemble AI"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}
