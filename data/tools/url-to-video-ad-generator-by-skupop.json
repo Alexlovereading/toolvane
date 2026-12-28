@@ -1,0 +1,21 @@
+{
+  "name": "URL to Video Ad Generator by SkuPop",
+  "slug": "url-to-video-ad-generator-by-skupop",
+  "url": "https://skupop.app/url-to-video",
+  "tagline": "URL to video for sellers: paste a product link and get three finished 15-second video ads for TikTok, Meta and Shopify",
+  "description": "SkuPop URL to Video turns any public product page link into three finished 15-second video ads. Paste a product URL and SkuPop reads the name, price, photos and key facts from the page; you confirm or fix them before filming. It works with public product pages, including most Shopify stores, and needs at least one sharp product photo of 300 x 300 px or more; if a marketplace blocks auto-reading, add photos and facts by hand. Each set shares one body and varies the first four seconds across three openings: Talk to camera, Unboxing and Product hero. Ads include captions, voiceover, price and a CTA, and export as watermark-free MP4 in 9:16, 4:5, 1:1 and 16:9 for TikTok, Meta, Reels and Shorts. Every set includes up to 15 stills, two free redos and refunds for failed shots. Built for ecommerce sellers, Shopify stores, DTC brands and agencies. Freemium: the script and one preview are free without a card; filming costs $9 per set, $39/mo for 15 ads or $99/mo for 42 ads.",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "url-to-video",
+    "ai-video-ads",
+    "ecommerce-marketing",
+    "shopify",
+    "tiktok-ads",
+    "meta-ads"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}
