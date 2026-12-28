@@ -1,0 +1,20 @@
+{
+  "name": "AI Tattoo Generator by Tatany",
+  "slug": "ai-tattoo-generator-by-tatany",
+  "url": "https://tatany.app/ai-tattoo-generator",
+  "tagline": "Turn ideas, symbols, and names into original custom tattoo designs in 12 styles with AI.",
+  "description": "AI Tattoo Generator by Tatany is a browser tool that turns personal memories, symbols, names, dates, or written prompts into original custom tattoo concepts. Describe your idea in up to 1,000 characters, choose a body placement and proportion, set complexity, and pick from 12 styles including Minimalist, New School, Black & Grey, Japanese, Neo Traditional, Blackwork, Realism, Trash Polka, Tribal, Dotwork, Surrealism, and Watercolor. Add lettering with eight font directions, use Remix with a reference image to iterate on a saved design, keep results private, and download a clean reference for your tattoo artist. It helps first-time clients, collectors, and artists anchor a consultation before the needle. Free starter tier; paid access adds 2K HD or 4K Studio output and more variations.",
+  "category": "Design",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "ai-tattoo-generator",
+    "tattoo-design",
+    "ai-art",
+    "text-to-image",
+    "fine-line-tattoo"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}
