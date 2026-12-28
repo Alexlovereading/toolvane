@@ -1,0 +1,21 @@
+{
+  "name": "2D Normal Map Generator by Spritemo",
+  "slug": "2d-normal-map-generator-by-spritemo",
+  "url": "https://spritemo.com/2d-normal-map-generator",
+  "tagline": "2D normal map generator for game sprites: pixel-aligned 1:1 tangent-space lighting maps for Unity, Godot and GameMaker",
+  "description": "Spritemo 2D Normal Map Generator creates clean, pixel-aligned 1:1 OpenGL tangent-space normal maps for 2D game sprites and sprite sheets. Upload a transparent PNG or WebP sheet, set its columns and rows, and get a matching normal map with the same grid, cell boundaries and silhouette so dynamic lights never swim across walk, run or attack frames. Neutral surfaces sit on #8080FF, with red encoding horizontal and green upward curvature. Relight results live in a 60 FPS browser sandbox with a moving point light, ambient and specular controls, or export paired PNG packs with Godot 4 CanvasTexture .tres files, Unity URP 2D JSON, Phaser 3 Light2D manifests and GameMaker strips. Built for indie developers, pixel artists and 2D animators making platformers, roguelikes and tactical RPGs. Freemium: preview and engine export are free without an account; new accounts get 30 free credits for 30 days and a normal map pass costs 10 credits.",
+  "category": "Design",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "2d-normal-map",
+    "game-dev",
+    "sprite-lighting",
+    "unity",
+    "godot",
+    "pixel-art"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}
