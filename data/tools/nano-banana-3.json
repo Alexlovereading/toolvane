@@ -1,0 +1,21 @@
+{
+  "name": "Nano Banana 3",
+  "slug": "nano-banana-3",
+  "url": "https://nanabanana3.com/",
+  "tagline": "Browser-based 8K AI image generator and photo editor with smart layer decomposition and clean transparent PNG cutouts.",
+  "description": "Nano Banana 3 (https://nanabanana3.com/) is an online AI photo editor and high-resolution image studio for graphic designers, brand marketers, and digital creators who need editable, production-ready visuals instead of flat single-layer images.\n\nIt generates detailed images up to 8K resolution and provides smart layer decomposition, clean transparent PNG cutouts, multi-image character and product consistency, and precision typography rendering for posters, packaging mockups, and social graphics. Creators can refine images through natural-language edits, isolate foreground subjects from backgrounds cleanly, and export sharp assets into Figma, Canva, or web storefronts.\n\nUse cases: transparent PNG stickers and layered design assets, ecommerce product shots and packaging mockups, crisp typography posters and campaigns, and browser photo editing. No desktop install is required, and a free tier lets anyone try image generation, cutouts, and conversational editing.",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "ai-image-generator",
+    "photo-editor",
+    "8k",
+    "layer-decomposition",
+    "transparent-png",
+    "typography"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}
