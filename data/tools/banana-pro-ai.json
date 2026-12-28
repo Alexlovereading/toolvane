@@ -1,0 +1,21 @@
+{
+  "name": "Banana Pro AI",
+  "slug": "banana-pro-ai",
+  "url": "https://bananaproai.app/",
+  "tagline": "Browser-based 4K AI image generator and conversational photo editor with consistent characters and crisp text.",
+  "description": "Banana Pro AI is a browser-based 4K AI image generator and conversational photo editing studio for designers, ecommerce sellers, marketers and content creators. Create ultra-crisp visuals from text prompts or reference photos, or edit existing images with natural-language instructions instead of masks and layers. Multi-reference character, product and style consistency keeps the same subject recognizable across scenes and outfit or prop swaps. Sharp, legible text and logo rendering suits posters, YouTube thumbnails and ad creatives. Replace backgrounds, adjust lighting and export high-resolution 4K visuals for commercial campaigns. Multi-turn conversational editing lets teams refine specific regions while keeping visual continuity across an entire campaign set. Use it for product photography, social ads, brand mockups and editorial illustrations. Runs 100% online with no installation and a free tier to test 4K generation and conversational editing.",
+  "category": "AI & ML",
+  "pricing": "Freemium",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "ai-image-generator",
+    "photo-editor",
+    "4k",
+    "character-consistency",
+    "text-rendering",
+    "design"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}
