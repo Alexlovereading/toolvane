@@ -1,0 +1,20 @@
+{
+  "name": "True Cost Calculator",
+  "slug": "true-cost-calculator",
+  "url": "https://isitworthbuying.org/tools/true-cost-calculator/",
+  "tagline": "Browser-local 3-year cost-per-use and product durability calculator for comparing everyday gear.",
+  "description": "True Cost Calculator helps buyers compare upfront price against real 3-year ownership cost for everyday consumer products like cookware, appliances, and gear. Enter purchase price, recurring consumables, expected replacement intervals, and usage frequency to calculate cost per use and compare budget versus durable options side by side. Runs completely in the browser with no account required.",
+  "category": "Productivity",
+  "pricing": "Free",
+  "open_source": false,
+  "repo_url": "",
+  "tags": [
+    "calculator",
+    "cost-per-use",
+    "shopping",
+    "productivity",
+    "browser-tool"
+  ],
+  "featured": false,
+  "submitted_at": "2026-12-28"
+}
